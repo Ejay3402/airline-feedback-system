@@ -1,0 +1,125 @@
+@use 'utils.scss' as u;
+
+.feedback {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #f0ecec;
+
+    .feedback-in {
+        width: 100%;
+        max-width: 500px;
+        margin: 11px;
+        text-align: center;border-radius: 10px;
+        padding: 25px 20px;
+        box-shadow: 1px 1px 3px #9f9292, -1px -1px 3px #9f9292;
+        background: #fff;
+
+        h1 {
+            margin: 15px auto;
+            font-size: clamp(1.1rem, 1.016rem + 0.421vw, 1.5rem);
+            align-items: center;
+        }
+
+        h2 {
+            margin: 11px auto;
+            font-size: clamp(0.96rem, 0.888rem + 0.358vw, 1.3rem);
+            color: #111;
+        }
+
+        form {
+            text-align: left;
+
+            label {
+                display: block;
+                span {
+                    font-size: 0.8rem;
+                    font-weight: 550;
+                    margin: 9px auto;
+                    color: #111;
+                    display: flex;
+                    align-items: center;
+
+                    .fi {
+                        margin: auto 5px;
+                        color: u.$p-color;
+                        font-size: clamp(0.7rem, 0.652rem + 0.242vw, 0.93rem);
+                    }
+                }
+            }
+
+            input,
+            textarea {
+                width: 100%;
+                padding: 8px;
+                margin: 9px auto;
+                border:  none;
+                border: 1.3px solid #e7dede;
+                background:  #f7f3f3;
+                border-radius: 8px;
+                transition: .450s ease-in;
+                font-size:  clamp(0.75rem, 0.729rem + 0.105vw, 0.85rem);
+                font-weight: 550;
+
+                &:hover, 
+                &:focus {
+                    border: 1.3px solid u.$p-color;
+                }
+            }
+            textarea {
+                resize: none;
+            }
+
+            .rate {
+                margin: 4px;
+                font-size: 1.6rem;
+                color:  #9f9292;
+                cursor: pointer;
+                padding: 2px;
+                transition:  .450s ease-in;
+                
+                &:hover {
+                    border: 1px solid u.$p-color;
+                }
+            }
+
+            .rated {
+                color:  u.$p-color;
+                transition: .500s ease-in;
+            }
+
+            button {
+                width: 100%;
+                margin: 11px auto;
+                border-radius: 9px;
+                padding: 9px;
+                background: u.$p-color;
+                border: none;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: all .400s ease-in-out;
+                
+                .bf {
+                    margin-left: 5px;
+                    transition: all .400s ease-in-out;
+                    margin-left: 5px;
+                }
+                
+                &:hover ,
+                &:focus {
+                    .bf {
+                        margin-left: 9px;
+                        rotate: 360deg;
+                    }
+                    background: rgb(206, 170, 14);
+                }
+                
+            }
+        }
+    }
+}

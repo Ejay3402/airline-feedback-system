@@ -1,0 +1,18 @@
+@use 'utils.scss'as u;
+
+
+.welcome {
+    width: 100%;
+    height: 100vh;
+    background: #faf7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1 {
+        display: flex;
+        align-items: center;
+        color: #111;
+        font-size: clamp(0.86rem, 0.788rem + 0.358vw, 1.2rem);
+    }
+}
